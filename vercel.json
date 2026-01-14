@@ -15,7 +15,19 @@
     ],
     "routes": [
         {
-            "src": "/api/(.*)",
+            "src": "/auth/(.*)",
+            "dest": "backend/main.py"
+        },
+        {
+            "src": "/generate-plan",
+            "dest": "backend/main.py"
+        },
+        {
+            "src": "/plans",
+            "dest": "backend/main.py"
+        },
+        {
+            "src": "/plans/(.*)",
             "dest": "backend/main.py"
         },
         {
